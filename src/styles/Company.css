@@ -1,0 +1,123 @@
+.heading_space {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.heading_space button {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--white);
+  background-color: var(--main-color);
+  border: 2px solid var(--main-color);
+  border-radius: 10px;
+  box-shadow: none;
+  cursor: pointer;
+  font-weight: 500;
+  padding: 7px 14px;
+  font-size: 1rem;
+  font-family: var(--font-space);
+  text-transform: capitalize;
+  transition: all 0.35s ease;
+}
+
+.heading_space button:hover {
+  background-color: var(--black);
+  border: 2px solid var(--white);
+}
+
+.heading_space button .back {
+  stroke-width: 2px;
+}
+
+.company-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 2%;
+  margin-top: 3rem;
+}
+.company-container .company-box {
+  width: 32%;
+  padding: 0.75rem;
+  margin-bottom: 0.8%;
+  border-radius: 0.6rem;
+  background-color: var(--light-theme);
+  border: 0.1rem solid var(--main-color);
+}
+.company-container .company-box .company-img {
+  width: 100%;
+  height: 10rem;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  position: relative;
+}
+.company-container .company-box .company-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 0.6rem;
+}
+.company-container .company-box .company-text h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  line-height: 1.4;
+  color: var(--main-color);
+}
+.company-container .company-box .company-text p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--grey-text);
+  margin-top: 0.6rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.company-container .company-box .company-text ul {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  list-style-type: none;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.company-container .company-box .company-text ul li {
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 0.2rem;
+  padding: 0.1rem 0.5rem;
+  color: var(--white);
+  background-color: var(--main-color);
+}
+.company-container .company-box .company-text ul li a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: var(--white);
+}
+
+@media screen and (max-width: 992px) {
+  .company-container .company-box {
+    width: 49%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heading_space {
+    align-items: start;
+  }
+
+  .heading_space button {
+    gap: 0;
+    border-radius: 5px;
+    padding: 5px 10px;
+  }
+  .company-container .company-box {
+    width: 100%;
+  }
+}

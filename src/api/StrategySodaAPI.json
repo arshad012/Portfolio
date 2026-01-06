@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "image": "assets/images/projects/strategy/yourideamedia.png",
+      "name": "Your Idea Media",
+      "detail": "I worked on designing and developing a fully customized website for Your Idea Media. Creating a user-friendly interface that balanced functionality with visual appeal. Applying UI/UX best practices to improve engagement and strengthen the brand’s online presence.",
+      "tech": ["HTML", "CSS", "BOOTSTRAP", "JAVASCRIPT"],
+      "link": "https://yourideamedia.netlify.app/"
+    },
+    {
+      "id": 2,
+      "image": "assets/images/projects/strategy/echha.png",
+      "name": "Echha Joshi",
+      "detail": "I designed and developed a WordPress website for Echha Joshi with a focus on clean, modern UI and intuitive UI. The website features a minimal, elegant layout that highlights content and storytelling while ensuring easy navigation. Using WordPress themes and custom styling, I created a responsive design that works seamlessly across devices.",
+      "tech": ["HTML", "CSS", "BOOTSTRAP", "JAVASCRIPT", "WORDPRESS"],
+      "link": "https://echhajoshi.netlify.app/"
+    },
+    {
+      "id": 3,
+      "image": "assets/images/projects/strategy/Jewellery.png",
+      "name": "JCP Jewellery",
+      "detail": "At JCP Jewellery Claims, I contributed to the design and development of a user-centric website that reflects the brand’s values of trust, clarity, and cultural understanding. Building responsive pages that work seamlessly across desktop, tablet, and mobile. Styling a modern, elegant interface that aligns with the brand’s identity in the jewellery and insurance sector.",
+      "tech": ["HTML", "CSS", "BOOTSTRAP", "JAVASCRIPT", "PHP"],
+      "link": "https://www.jcpjewelleryclaims.co.uk/"
+    }
+  ]
+}

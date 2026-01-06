@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "image": "assets/images/projects/reactjs/World-Map.png",
+      "name": "World Map",
+      "detail": "A React.js application that uses the REST Countries API to display detailed information about every nation. Users can search, sort, and filter countries by region to explore data such as population, capital, and flags in an interactive and responsive interface.",
+      "tech": ["HTML", "SCSS", "REACT JS", "Countries API"],
+      "link": "https://worldmapsapi.netlify.app/"
+    },
+    {
+      "id": 2,
+      "image": "assets/images/projects/reactjs/CRUD-App.png",
+      "name": "CRUD App",
+      "detail": "A React.js CRUD application that interacts with a JSON API to Create, Read, Update, and Delete data dynamically. Users can add, edit, update and remove records through an interactive interface, while React hooks (useState, useEffect) manage state and API calls.",
+      "tech": ["HTML", "CSS", "REACT JS", "JSON API"],
+      "link": "https://crudjsonapi.netlify.app/"
+    },
+    {
+      "id": 3,
+      "image": "assets/images/projects/reactjs/weather_app.png",
+      "name": "Weather App",
+      "detail": "A React.js weather app that provides real-time weather updates for any City using a reliable Weather API. With a responsive design and modern UI elements, users can easily search cities, view current conditions, temperature, and forecasts through an elegant, interactive interface.",
+      "tech": ["HTML", "CSS", "REACT JS", "Weather API", "Routing"],
+      "link": "https://weatherappcities.netlify.app/"
+    },
+    {
+      "id": 4,
+      "image": "assets/images/projects/reactjs/cityluxe.png",
+      "name": "City Luxe Hotel",
+      "detail": "A React.js website built for CityLuxe Hotel that dynamically displays room details, destinations, and amenities. Featuring smooth routing, responsive design, fontawesome icons and modern UI components, the app allows users to explore available suites, view high-quality images, and learn about CityLuxe’s luxury services — all in an elegant, interactive interface.",
+      "tech": ["HTML", "CSS", "REACT JS", "Routing"],
+      "link": "https://cityluxehotel.netlify.app/"
+    },
+    {
+      "id": 5,
+      "image": "assets/images/projects/reactjs/fitclub.png",
+      "name": "Fitclub Gym",
+      "detail": "React.js is a beginner-friendly project featuring a clean and modern layout. It uses React Icons for visuals and the Framer Motion library for smooth animations. The main goal is to learn React components, props, and animation effects while creating an engaging and responsive fitness-themed website.",
+      "tech": ["HTML", "CSS", "REACT JS"],
+      "link": "https://thefitclubsinglepage.netlify.app/"
+    },
+    {
+      "id": 6,
+      "image": "assets/images/projects/reactjs/edusity.png",
+      "name": "Edusity",
+      "detail": "React.js is a beginner-friendly project with a clean and responsive design. It allows users to explore courses and colleges through dynamic content and interactive UI while helping learners practice React components, props, routing, and state management.",
+      "tech": ["HTML", "CSS", "REACT JS"],
+      "link": "https://edusitysinglepage.netlify.app/"
+    },
+    {
+      "id": 7,
+      "image": "assets/images/projects/reactjs/Real-Estate.png",
+      "name": "Real Estate",
+      "detail": "A Real Estate Landing Page built with React.js is a beginner-friendly project, clean and responsive layout. The main goal is to learn React components, props, hooks, and basic styling while creating a visually appealing single-page website.",
+      "tech": ["HTML", "CSS", "REACT JS"],
+      "link": "https://mdrealstate.netlify.app/"
+    }
+  ]
+}
